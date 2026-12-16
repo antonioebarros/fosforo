@@ -1,0 +1,25 @@
+Fósforo • Debian 13 com KDE Plasma 6
+
+Antes de formatar, copie o ZIP para outro disco, pendrive ou nuvem.
+Confirme que consegue abri-lo no destino. Se o disco for criptografado,
+guarde também o meio de desbloqueio fora do computador.
+
+Depois de reinstalar o Debian com KDE Plasma, entre na sua sessão normal.
+1. Extraia o ZIP e abra a pasta Fosforo.
+2. Pressione F4 no Dolphin para abrir o terminal nessa pasta.
+3. Execute o comando abaixo como usuário comum.
+
+   sh reinstalar.sh
+
+4. Confira a prévia e clique em Aplicar ao Plasma. Nas próximas vezes,
+   abra Fósforo — Aparência pelo menu de aplicativos.
+
+O script só solicita sudo para dependências ausentes, via APT. Nesse caso
+precisa de rede e de uma conta autorizada. Em uma instalação nova, recupera
+as preferências do ZIP. Se já existirem preferências locais, elas têm
+prioridade. O pacote usa os ícones Breeze Dark do sistema como base.
+
+Esta cópia inclui o gerenciador, os geradores do tema e as preferências
+do momento da exportação. Não inclui arquivos pessoais, papel de parede,
+layout do Plasma ou outros aplicativos. Gere outro ZIP no gerenciador
+para guardar alterações futuras.
